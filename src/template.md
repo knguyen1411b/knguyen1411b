@@ -93,10 +93,10 @@
 
 ---
 
-## Quote Of The Day
+## Quote Of The Week
 
 <p align="center">
-  <img src="https://img.shields.io/badge/💡_Quote_of_the_Day-{{DATE}}-2ea44f?style=flat-square" alt="Quote of the Day" />
+  <img src="https://img.shields.io/badge/💡_Quote_of_the_Week-{{DATE}}-2ea44f?style=flat-square" alt="Quote of the Week" />
 </p>
 
 > _"{{QUOTE}}"_
@@ -111,12 +111,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knguyen1411b/knguyen1411b/github-breakout/images/breakout-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knguyen1411b/knguyen1411b/github-breakout/images/breakout-light.svg"/>
-    <img alt="Breakout Game" src="https://raw.githubusercontent.com/knguyen1411b/knguyen1411b/github-breakout/images/breakout-light.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="src/public/svg/breakout-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="src/public/svg/breakout-light.svg" />
+    <img alt="Breakout Game" src="src/public/svg/breakout-light.svg" />
   </picture>
-</p>
-
-<p align="center">
-  <sub>Last updated (UTC+7): <code>{{UPDATED_AT}}</code></sub>
 </p>

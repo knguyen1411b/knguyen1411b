@@ -93,16 +93,16 @@
 
 ---
 
-## Quote Of The Day
+## Quote Of The Week
 
 <p align="center">
-  <img src="https://img.shields.io/badge/💡_Quote_of_the_Day-05/11/2026-2ea44f?style=flat-square" alt="Quote of the Day" />
+  <img src="https://img.shields.io/badge/💡_Quote_of_the_Week-27/11/2026-2ea44f?style=flat-square" alt="Quote of the Week" />
 </p>
 
-> _"Rest and be kind, you don't have to prove anything."_
+> _"It doesn't matter how much you want. What really matters is how much you want it."_
 
 <p align="right">
-  <sub>- Jack Kerouac</sub>
+  <sub>- Ralph Marston</sub>
 </p>
 
 ---
@@ -111,12 +111,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knguyen1411b/knguyen1411b/github-breakout/images/breakout-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knguyen1411b/knguyen1411b/github-breakout/images/breakout-light.svg"/>
-    <img alt="Breakout Game" src="https://raw.githubusercontent.com/knguyen1411b/knguyen1411b/github-breakout/images/breakout-light.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="src/public/svg/breakout-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="src/public/svg/breakout-light.svg" />
+    <img alt="Breakout Game" src="src/public/svg/breakout-light.svg" />
   </picture>
-</p>
-
-<p align="center">
-  <sub>Last updated (UTC+7): <code>05/11/2026</code></sub>
 </p>
