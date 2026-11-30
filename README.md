@@ -96,13 +96,13 @@
 ## Quote Of The Week
 
 <p align="center">
-  <img src="https://img.shields.io/badge/💡_Quote_of_the_Week-27/11/2026-2ea44f?style=flat-square" alt="Quote of the Week" />
+  <img src="https://img.shields.io/badge/💡_Quote_of_the_Week-30/11/2026-2ea44f?style=flat-square" alt="Quote of the Week" />
 </p>
 
-> _"It doesn't matter how much you want. What really matters is how much you want it."_
+> _"The very essence of instinct is that it's followed independently of reason."_
 
 <p align="right">
-  <sub>- Ralph Marston</sub>
+  <sub>- Charles Darwin</sub>
 </p>
 
 ---
