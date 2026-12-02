@@ -38,7 +38,7 @@
 ## Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,express,spring,postgres,mysql,docker,git" alt="React, Next.js, TypeScript, Tailwind CSS, Node.js, Express, Spring Boot, PostgreSQL, MySQL, Docker, Git" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,express,nestjs,spring,go,prisma,postgres,mysql,docker,git" alt="React, Next.js, TypeScript, Tailwind CSS, Node.js, Express, NestJS, Spring Boot, Go, Prisma, PostgreSQL, MySQL, Docker, Git" />
 </p>
 
 ---
