@@ -96,13 +96,13 @@
 ## Quote Of The Week
 
 <p align="center">
-  <img src="https://img.shields.io/badge/💡_Quote_of_the_Week-30/11/2026-2ea44f?style=flat-square" alt="Quote of the Week" />
+  <img src="https://img.shields.io/badge/💡_Quote_of_the_Week-07/12/2026-2ea44f?style=flat-square" alt="Quote of the Week" />
 </p>
 
-> _"The very essence of instinct is that it's followed independently of reason."_
+> _"Life may be full of pain but that's not an excuse to give up."_
 
 <p align="right">
-  <sub>- Charles Darwin</sub>
+  <sub>- Arnold Schwarzenegger</sub>
 </p>
 
 ---
