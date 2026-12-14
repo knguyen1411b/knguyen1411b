@@ -96,13 +96,13 @@
 ## Quote Of The Week
 
 <p align="center">
-  <img src="https://img.shields.io/badge/💡_Quote_of_the_Week-07/12/2026-2ea44f?style=flat-square" alt="Quote of the Week" />
+  <img src="https://img.shields.io/badge/💡_Quote_of_the_Week-14/12/2026-2ea44f?style=flat-square" alt="Quote of the Week" />
 </p>
 
-> _"Life may be full of pain but that's not an excuse to give up."_
+> _"A man who dares to waste one hour of time has not discovered the value of life."_
 
 <p align="right">
-  <sub>- Arnold Schwarzenegger</sub>
+  <sub>- Charles Darwin</sub>
 </p>
 
 ---
