@@ -96,13 +96,13 @@
 ## Quote Of The Week
 
 <p align="center">
-  <img src="https://img.shields.io/badge/💡_Quote_of_the_Week-14/12/2026-2ea44f?style=flat-square" alt="Quote of the Week" />
+  <img src="https://img.shields.io/badge/💡_Quote_of_the_Week-21/12/2026-2ea44f?style=flat-square" alt="Quote of the Week" />
 </p>
 
-> _"A man who dares to waste one hour of time has not discovered the value of life."_
+> _"I will love the light for it shows me the way, yet I will endure the darkness because it shows me the stars."_
 
 <p align="right">
-  <sub>- Charles Darwin</sub>
+  <sub>- Og Mandino</sub>
 </p>
 
 ---
